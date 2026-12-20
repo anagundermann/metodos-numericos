@@ -1,17 +1,21 @@
-
 ---
 title: "Métodos numéricos para ecuaciones diferenciales"
 subtitle: "Simulación, estabilidad y visualización interactiva"
 author: "Ana Gundermann"
 description: "Métodos numéricos en Python: masa-resorte no lineal, ecuación de transporte y ecuación del calor. Visualización, estabilidad y precisión."
+
 open-graph:
   image: portada.png
   image-alt: "Métodos numéricos en Python: sistemas dinámicos, transporte y difusión"
+
 format:
   html:
     theme: cosmo
     css: styles_mn.css
     include-after-body: footer.html
+    include-in-header:
+      text: |
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
     lang: es
     title-block-style: none
     toc: true
@@ -23,6 +27,7 @@ format:
     html-math-method: katex
     resources:
       - Informe_M_Numerico_Ana_Gundermann.pdf
+      - favicon.svg
 
 jupyter: python3
 
